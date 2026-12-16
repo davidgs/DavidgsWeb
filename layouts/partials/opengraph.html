@@ -1,10 +1,10 @@
-{{ $title := (index site.Data site.Language.Lang).site.openGraph.title | default site.Title }}
-{{ $type := (index site.Data site.Language.Lang).site.openGraph.type | default "website" }}
-{{ $description := (index site.Data site.Language.Lang).site.openGraph.description | default (index site.Data
+{{ $title := (index hugo.Data site.Language.Lang).site.openGraph.title | default site.Title }}
+{{ $type := (index hugo.Data site.Language.Lang).site.openGraph.type | default "website" }}
+{{ $description := (index hugo.Data site.Language.Lang).site.openGraph.description | default (index hugo.Data
 site.Language.Lang).site.description }}
-{{ $image := (index site.Data site.Language.Lang).site.openGraph.card | default (index site.Data
+{{ $image := (index hugo.Data site.Language.Lang).site.openGraph.card | default (index hugo.Data
 site.Language.Lang).author.card }}
-{{ $url := (index site.Data site.Language.Lang).site.openGraph.url | default site.BaseURL }}
+{{ $url := (index hugo.Data site.Language.Lang).site.openGraph.url | default site.BaseURL }}
 
 <!-- ============ open graph tags ========== -->
 <meta property="og:title" content="{{ $title }}" />
@@ -13,4 +13,8 @@ site.Language.Lang).author.card }}
 <meta property="og:url" content="{{ $url }}">
 <meta property="og:image" content="{{ $image }}" />
 <meta property="og:site_name" content="{{ site.Title }}" />
-{{ template "_internal/twitter_cards.html" . }}
+{{/* Toha adds Twitter cards itself on every page but the home page */}}
+{{ if .IsHome }}{{ partial "twitter_cards.html" . }}{{ end }}
+
+{{/* Here because Toha includes this partial in <head> on every page. */}}
+{{ partial "theme-scheme.html" . }}
