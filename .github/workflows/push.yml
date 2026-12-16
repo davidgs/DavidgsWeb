@@ -17,30 +17,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Web Repo
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: davidgs/DavidgsWeb
           submodules: true  # Fetch Hugo themes (true OR recursive)
           fetch-depth: 0    # Fetch all history for .GitInfo and .Lastmod
           path: ./DavidgsWeb
       - name: Checkout Translate
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
         with:
           repository: davidgs/Translator
           path: ./translate
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: '0.146.0'
+          hugo-version: '0.172.3'
           extended: true
       - name: Setup go
-        uses: actions/setup-go@v6
+        uses: actions/setup-go@v7
         with:
-          go-version: '1.25.5'
+          go-version: '1.27'
       - name: Build Translator
         run: cd ./translate; go build translate.go
       - name: Create Secret
-        uses: jsdaniell/create-json@1.1.2
+        uses: jsdaniell/create-json@v1.2.4
         with:
           name: "./translate/google-secret.json"
           json: ${{ secrets.TRANSLATE_SECRET }}
@@ -48,7 +48,7 @@ jobs:
         run: cd ./translate; ./translate ../DavidgsWeb/content/posts/
       - name: ReCommit
         # run: cd ./DavidgsWeb
-        uses: stefanzweifel/git-auto-commit-action@v4
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           # Optional, but recommended
           # Defaults to "Apply automatic changes"

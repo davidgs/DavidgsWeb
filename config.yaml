@@ -1,6 +1,6 @@
 baseURL: https://davidgs.com/
 
-languageCode: en-us
+locale: en-us
 title: "David G. Simmons"
 # theme:
 #   - davidgs
@@ -17,24 +17,24 @@ rssLimit: 25
 # For any more details, you can check the official documentation: https://gohugo.io/content-management/multilingual/
 languages:
   en:
-    languageName: English
-    languageCode: "en"
+    label: English
+    locale: "en"
     weight: 0
   de:
-    languageName: Deutsche
-    languageCode: "de"
+    label: Deutsche
+    locale: "de"
     weight: 1
   nl:
-    languageName: Dutch
-    languageCode: "nl"
+    label: Dutch
+    locale: "nl"
     weight: 2
   es:
-    languageName: Español
-    languageCode: "es"
+    label: Español
+    locale: "es"
     weight: 3
   fr:
-    languageName: Français
-    languageCode: "fr"
+    label: Français
+    locale: "fr"
     weight: 4
 
 flags:
@@ -111,6 +111,7 @@ params:
       services:
         google:
           id: G-EG3Z8Q98FZ
+          respectDoNotTrack: true
         statcounter:
           project: 10096606
           security: 2eda6207
@@ -119,6 +120,7 @@ params:
         posthog:
           apiKey: __POSTHOG_API_KEY__
           host: dgs.davidgs.com
+          uiHost: us.posthog.com
         #   # Optional configuration
           options:
             defaults: '2025-11-30'
@@ -188,7 +190,7 @@ module:
   mounts:
     - source: static/files
       target: static/files
-    - source: ./node_modules/flag-icon-css/flags
+    - source: ./node_modules/flag-icons/flags
       target: static/flags
     - source: ./node_modules/@fontsource/mulish/files
       target: static/files

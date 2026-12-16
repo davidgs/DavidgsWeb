@@ -48,8 +48,11 @@ Native speakers are especially encouraged to improve translations! Please:
 
 ### Development Setup
 
-1. Clone the repository
-2. Install dependencies:
+1. Install Hugo extended 0.163 or newer, and Dart Sass:
+   ```bash
+   brew install hugo sass/sass/sass
+   ```
+2. Clone the repository and install dependencies:
    ```bash
    npm install
    ```
