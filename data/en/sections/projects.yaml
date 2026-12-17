@@ -25,14 +25,21 @@ buttons:
 
 # your projects
 projects:
-  - name: QR Builder
-    logo: /images/sections/projects/qr-builder.io.jpg
+  - name: Duckling
+    logo: /images/sections/projects/duckling.png
     role: Owner, Designer, Developer, Chief Dog Walker
-    timeline: "Decmber 2023 - Present"
-    repo: https://github.com/davidgs/web-qr # If your project is a public repo on GitHub, then provide this link. it will show star count.
-    #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-    summary: QR Builder is a simple, modern interface to building custom QR Codes for you and your brand. Customize nearly every aspect of your QR Codes to reflect your personality or brand, all while retaining complete control over how you track QR Code usage.
-    tags: ["professional", "marketing"]
+    timeline: "December 2025 - Present"
+    repo: https://github.com/duckling-ui/duckling # If your project is a public repo on GitHub, then provide this link. it will show star count.
+    summary: A modern, browser-based interface for Docling, the open source document conversion library. Drag and drop PDFs, Word documents, images, and more to convert them to Markdown, HTML, JSON, and other formats.
+    tags: ["professional", "docling"]
+
+  - name: PetXport
+    logo: /images/sections/projects/petxport.png
+    role: Owner, Designer, Developer
+    timeline: "November 2026 - Present"
+    repo: https://github.com/davidgs/PetXport
+    summary: Helps animal rescues plan long-distance volunteer pet transports as a relay. It splits the trip into short legs, finds nearby volunteer drivers, and keeps everyone in touch on the day. See it at [petxport.org](https://petxport.org).
+    tags: ["hobby", "animal rescue"]
 
   - name: DevRelCollective
     logo: /images/sections/projects/DevRel.jpg
@@ -42,15 +49,6 @@ projects:
     #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
     summary: The DevRel Collective. An industry professional group of about 2,000 DevRel professionals.
     tags: ["professional", "devrel"]
-
-  - name: Camunda Halloween
-    logo: /images/sections/projects/DoorbellCam.jpg
-    role: Developer
-    timeline: "October, 2020"
-    repo: https://github.com/camunda-community-hub/CamundaHalloween
-    #url: ""
-    summary: A fun IoT-based Halloween (or dog) treat dispenser using IoT cameras, BPMN, and MQTT.
-    tags: ["professional", "iot"]
 
   - name: Swift Library for InfluxDB
     logo: /images/sections/projects/swift.jpg

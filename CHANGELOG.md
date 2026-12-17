@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Duckling in the Projects section, in all five languages; it replaces QR Builder, which was only on the English page
+- PetXport in the Projects section, in all five languages
+
 ### Fixed
 - Google Analytics tag never loaded; it now loads from the site's script bundle
 - PostHog started without an API key
@@ -19,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 - Unused `@atproto/api` dependency
+- Camunda Halloween from the Projects section, in all five languages
 - Google AdSense, along with the unused `old-analytics.html` partial that held it
 
 ### Security

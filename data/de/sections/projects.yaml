@@ -23,6 +23,22 @@ buttons:
 
 # your projects
 projects:
+- name: Duckling
+  logo: /images/sections/projects/duckling.png
+  role: Eigentümer, Designer, Entwickler, Chef-Gassigeher
+  timeline: "Dezember 2025 - Gegenwart"
+  repo: https://github.com/duckling-ui/duckling # If your project is a public repo on GitHub, then provide this link. it will show star count.
+  summary: Eine moderne, browserbasierte Oberfläche für Docling, die Open-Source-Bibliothek zur Dokumentenkonvertierung. PDFs, Word-Dokumente, Bilder und mehr lassen sich per Drag-and-drop in Markdown, HTML, JSON und andere Formate umwandeln.
+  tags: ["professional", "docling"]
+
+- name: PetXport
+  logo: /images/sections/projects/petxport.png
+  role: Eigentümer, Designer, Entwickler
+  timeline: "November 2026 - Gegenwart"
+  repo: https://github.com/davidgs/PetXport
+  summary: Hilft Tierschutzorganisationen, ehrenamtliche Tiertransporte über lange Strecken als Staffel zu planen. Die Fahrt wird in kurze Etappen aufgeteilt, Ehrenamtliche in der Nähe werden gefunden, und am Transporttag bleiben alle in Kontakt. Mehr auf [petxport.org](https://petxport.org).
+  tags: ["hobby", "animal rescue"]
+
 - name: DevRelCollective
   logo: /images/sections/projects/DevRel.jpg
   role: Moderator
@@ -31,15 +47,6 @@ projects:
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
   summary: Das DevRel-Kollektiv. Eine Branchengruppe von rund 2.000 DevRel-Fachleuten.
   tags: ["professional", "devrel"]
-
-- name: Camunda Halloween
-  logo: /images/sections/projects/DoorbellCam.jpg
-  role: Entwickler
-  timeline: "Oktober, 2020"
-  repo: https://github.com/camunda-community-hub/CamundaHalloween
-  #url: ""
-  summary: Ein lustiger IoT-basierter Halloween- (oder Hunde-) Behandlungsspender mit IoT-Kameras, BPMN und MQTT.
-  tags: ["professional", "iot"]
 
 - name: Swift Library für InfluxDB
   logo: /images/sections/projects/swift.jpg
