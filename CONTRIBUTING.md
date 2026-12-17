@@ -48,10 +48,20 @@ Native speakers are especially encouraged to improve translations! Please:
 
 ### Development Setup
 
-1. Install Hugo extended 0.163 or newer, and Dart Sass:
+1. Install Hugo extended 0.163 or newer:
    ```bash
-   brew install hugo sass/sass/sass
+   brew install hugo
    ```
+   Then install Dart Sass 1.109.0, the version the deploy workflow uses. Homebrew installs
+   Dart Sass 2.x, which cannot compile Bootstrap 5.3 (`Undefined operation "red(#0d6efd) > 0"`).
+   On an Apple silicon Mac:
+   ```bash
+   mkdir -p ~/.local/share/dart-sass/1.109.0 ~/.local/bin
+   curl -fsSL https://github.com/sass/dart-sass/releases/download/1.109.0/dart-sass-1.109.0-macos-arm64.tar.gz | tar -xz --strip-components 1 -C ~/.local/share/dart-sass/1.109.0
+   ln -s ~/.local/share/dart-sass/1.109.0/sass ~/.local/bin/sass
+   ```
+   For other systems, use the matching file from the
+   [1.109.0 release](https://github.com/sass/dart-sass/releases/tag/1.109.0). `sass --version` should print `1.109.0`.
 2. Clone the repository and install dependencies:
    ```bash
    npm install

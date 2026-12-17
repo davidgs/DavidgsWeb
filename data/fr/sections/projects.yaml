@@ -23,6 +23,22 @@ buttons:
 
 # your projects
 projects:
+- name: Duckling
+  logo: /images/sections/projects/duckling.png
+  role: Propriétaire, concepteur, développeur et promeneur de chiens en chef
+  timeline: "Décembre 2025 - Aujourd'hui"
+  repo: https://github.com/duckling-ui/duckling # If your project is a public repo on GitHub, then provide this link. it will show star count.
+  summary: Une interface moderne, accessible depuis le navigateur, pour Docling, la bibliothèque open source de conversion de documents. Glissez-déposez des PDF, des documents Word, des images et plus encore pour les convertir en Markdown, HTML, JSON et d'autres formats.
+  tags: ["professional", "docling"]
+
+- name: PetXport
+  logo: /images/sections/projects/petxport.png
+  role: Propriétaire, concepteur, développeur
+  timeline: "Novembre 2026 - Aujourd'hui"
+  repo: https://github.com/davidgs/PetXport
+  summary: Aide les refuges à organiser en relais le transport bénévole d'animaux sur de longues distances. L'application découpe le trajet en courtes étapes, trouve des conducteurs bénévoles à proximité et garde tout le monde en contact le jour J. À découvrir sur [petxport.org](https://petxport.org).
+  tags: ["hobby", "animal rescue"]
+
 - name: DevRelCollective
   logo: /images/sections/projects/DevRel.jpg
   role: Modérateur
@@ -31,15 +47,6 @@ projects:
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
   summary: Le collectif DevRel. Un groupe professionnel de l'industrie d'environ 2000 professionnels DevRel.
   tags: ["professional", "devrel"]
-
-- name: Camunda Halloween
-  logo: /images/sections/projects/DoorbellCam.jpg
-  role: Developer
-  timeline: "October, 2020"
-  repo: https://github.com/camunda-community-hub/CamundaHalloween
-  #url: ""
-  summary: Un distributeur de friandises d'Halloween (ou de chien) basé sur l'IoT utilisant des caméras IoT, BPMN et MQTT.
-  tags: ["professional", "iot"]
 
 - name: Swift Bibliothèque for InfluxDB
   logo: /images/sections/projects/swift.jpg

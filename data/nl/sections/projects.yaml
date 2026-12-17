@@ -23,6 +23,22 @@ buttons:
 
 # your projects
 projects:
+- name: Duckling
+  logo: /images/sections/projects/duckling.png
+  role: Eigenaar, ontwerper, ontwikkelaar en hoofdhondenuitlater
+  timeline: "December 2025 - Heden"
+  repo: https://github.com/duckling-ui/duckling # If your project is a public repo on GitHub, then provide this link. it will show star count.
+  summary: Een moderne, browsergebaseerde interface voor Docling, de opensourcebibliotheek voor documentconversie. Sleep pdf's, Word-documenten, afbeeldingen en meer naar het venster om ze om te zetten naar Markdown, HTML, JSON en andere formaten.
+  tags: ["professional", "docling"]
+
+- name: PetXport
+  logo: /images/sections/projects/petxport.png
+  role: Eigenaar, ontwerper, ontwikkelaar
+  timeline: "November 2026 - Heden"
+  repo: https://github.com/davidgs/PetXport
+  summary: Helpt dierenopvangorganisaties om vrijwillige dierentransporten over lange afstanden als estafette te plannen. De rit wordt opgedeeld in korte etappes, vrijwillige chauffeurs in de buurt worden gevonden en iedereen houdt op de dag zelf contact. Meer op [petxport.org](https://petxport.org).
+  tags: ["hobby", "animal rescue"]
+
 - name: DevRelCollective
   logo: /images/sections/projects/DevRel.jpg
   role: Moderator
@@ -31,15 +47,6 @@ projects:
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
   summary: Het DevRel-collectief. Een professionele groep van ongeveer 2.000 DevRel-professionals.
   tags: ["professional", "devrel"]
-
-- name: Camunda Halloween
-  logo: /images/sections/projects/DoorbellCam.jpg
-  role: Developer
-  timeline: "October, 2020"
-  repo: https://github.com/camunda-community-hub/CamundaHalloween
-  #url: ""
-  summary: Een leuke op IoT gebaseerde Halloween (of honden) traktatie-dispenser met IoT-camera's, BPMN en MQTT.
-  tags: ["professional", "iot"]
 
 - name: Swift Library voor InfluxDB
   logo: /images/sections/projects/swift.jpg
